@@ -1,0 +1,1 @@
+import Link from 'next/link';export default function NotFound(){return <section className="wrap section"><h1>Página no encontrada</h1><Link className="btn" href="/catalogo/">Volver al catálogo</Link></section>;}

@@ -1,0 +1,1 @@
+import type {MetadataRoute} from 'next';import {business,siteUrl} from '@/config/business';export const dynamic='force-static';export default function robots():MetadataRoute.Robots{return {rules:{userAgent:'*',...(business.demo?{disallow:'/'}:{allow:'/'})},...(!business.demo&&siteUrl?{sitemap:`${siteUrl}/sitemap.xml`}:{})};}

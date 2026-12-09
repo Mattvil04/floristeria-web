@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "sol-de-mi-vida",
+    "name": "Sol de mi vida",
+    "category": "Girasoles",
+    "price": 18.5,
+    "description": "Cinco girasoles en papel kraft, con la sencillez de un detalle que alegra el día.",
+    "features": [
+      "5 girasoles (composición referencial)",
+      "Envoltura o base según el diseño",
+      "Tarjeta personalizable"
+    ],
+    "availability": "Consultar disponibilidad",
+    "image": "/images/sol-de-mi-vida.svg",
+    "photoUrl": "https://images.pexels.com/photos/9168326/pexels-photo-9168326.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "featured": true,
+    "previousPrice": null,
+    "demo": true
+  },
+  {
+    "slug": "abrazo-dorado",
+    "name": "Abrazo dorado",
+    "category": "Ramos de flores",
+    "price": 28,
+    "description": "Girasoles y flores blancas en una composición delicada y luminosa.",
+    "features": [
+      "7 girasoles (composición referencial)",
+      "Envoltura o base según el diseño",
+      "Tarjeta personalizable"
+    ],
+    "availability": "Consultar disponibilidad",
+    "image": "/images/abrazo-dorado.svg",
+    "photoUrl": "https://images.pexels.com/photos/29658176/pexels-photo-29658176.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "featured": true,
+    "previousPrice": 32,
+    "demo": true
+  },
+  {
+    "slug": "amanecer",
+    "name": "Amanecer",
+    "category": "Arreglos florales",
+    "price": 35,
+    "description": "Un arreglo de girasoles con follaje, pensado para iluminar cualquier espacio.",
+    "features": [
+      "8 girasoles (composición referencial)",
+      "Envoltura o base según el diseño",
+      "Tarjeta personalizable"
+    ],
+    "availability": "Consultar disponibilidad",
+    "image": "/images/amanecer.svg",
+    "photoUrl": null,
+    "featured": true,
+    "previousPrice": null,
+    "demo": true
+  },
+  {
+    "slug": "feliz-vuelta-al-sol",
+    "name": "Feliz vuelta al sol",
+    "category": "Flores para cumpleaños",
+    "price": 24,
+    "description": "Un ramo alegre con una tarjeta para celebrar un nuevo año de vida.",
+    "features": [
+      "6 girasoles (composición referencial)",
+      "Envoltura o base según el diseño",
+      "Tarjeta personalizable"
+    ],
+    "availability": "Consultar disponibilidad",
+    "image": "/images/feliz-vuelta-al-sol.svg",
+    "photoUrl": "https://images.pexels.com/photos/33822681/pexels-photo-33822681.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "featured": false,
+    "previousPrice": 28,
+    "demo": true
+  },
+  {
+    "slug": "nuestro-sol",
+    "name": "Nuestro sol",
+    "category": "Flores para aniversarios",
+    "price": 42,
+    "description": "Una composición generosa para compartir un momento especial.",
+    "features": [
+      "10 girasoles (composición referencial)",
+      "Envoltura o base según el diseño",
+      "Tarjeta personalizable"
+    ],
+    "availability": "Consultar disponibilidad",
+    "image": "/images/nuestro-sol.svg",
+    "photoUrl": null,
+    "featured": false,
+    "previousPrice": null,
+    "demo": true
+  },
+  {
+    "slug": "pequena-alegria",
+    "name": "Pequeña alegría",
+    "category": "Regalos especiales",
+    "price": 15,
+    "description": "Tres girasoles y una tarjeta: un gesto pequeño lleno de significado.",
+    "features": [
+      "3 girasoles (composición referencial)",
+      "Envoltura o base según el diseño",
+      "Tarjeta personalizable"
+    ],
+    "availability": "Consultar disponibilidad",
+    "image": "/images/pequena-alegria.svg",
+    "photoUrl": null,
+    "featured": false,
+    "previousPrice": null,
+    "demo": true
+  }
+]

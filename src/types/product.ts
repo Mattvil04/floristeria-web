@@ -1,0 +1,1 @@
+export interface Product { slug:string; name:string; category:string; price:number; description:string; features:string[]; availability:string; image:string; photoUrl:string|null; featured:boolean; previousPrice:number|null; demo:boolean }
